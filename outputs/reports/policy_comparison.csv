@@ -1,0 +1,7 @@
+policy,minutes,sla_violation_count,sla_violation_rate_pct,avg_latency_ms_simulated,p95_latency_ms_simulated,max_latency_ms_simulated,instance_minutes,avg_instances,infra_cost_usd_illustrative,sla_penalty_usd_illustrative,total_cost_usd_illustrative,scale_up_ops,scale_down_ops,emergency_ops,predictive_scale_up_ops,oscillations,violation_count_vs_reactive,instance_minutes_vs_reactive_pct,total_cost_vs_reactive_pct
+reactive_baseline,4305.0,6.0,0.139,55.34,71.29,670.89,16362.0,3.801,27.82,3.0,30.82,8.0,8.0,8.0,0.0,0.0,0.0,0.0,0.0
+predictive_only,4305.0,23.0,0.534,121.81,87.61,56326.07,12915.0,3.0,21.96,11.5,33.46,0.0,0.0,0.0,0.0,0.0,17.0,-21.07,8.57
+hybrid,4305.0,6.0,0.139,55.71,71.29,670.89,15178.0,3.526,25.8,3.0,28.8,8.0,8.0,8.0,0.0,1.0,0.0,-7.24,-6.55
+hybrid_no_anomaly_gate,4305.0,6.0,0.139,55.71,71.29,670.89,15175.0,3.525,25.8,3.0,28.8,8.0,8.0,8.0,0.0,1.0,0.0,-7.25,-6.55
+predictive_only_no_anomaly_gate,4305.0,23.0,0.534,121.81,87.61,56326.07,12915.0,3.0,21.96,11.5,33.46,0.0,0.0,0.0,0.0,0.0,17.0,-21.07,8.57
+hybrid_legacy_no_pending_awareness,4305.0,6.0,0.139,55.71,71.29,670.89,15178.0,3.526,25.8,3.0,28.8,8.0,8.0,8.0,0.0,1.0,0.0,-7.24,-6.55

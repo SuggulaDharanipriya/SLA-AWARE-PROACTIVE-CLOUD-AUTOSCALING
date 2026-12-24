@@ -1,0 +1,39 @@
+{
+  "schema": "phase2",
+  "forecasting_metrics": {
+    "cpu_rmse": 6.41080977588844,
+    "cpu_mae": 2.859579315607199,
+    "cpu_rmse_normalized": 0.0641080977588844,
+    "cpu_naive_rmse": 7.949853012414487,
+    "req_rmse": 3.867194700557562,
+    "req_mae": 1.8818911027785943,
+    "req_naive_rmse": 4.869533448344368,
+    "cpu_rmse_improvement_pct": 19.359392357603067,
+    "req_rmse_improvement_pct": 20.583876431274938
+  },
+  "simulation_summary": {
+    "minutes_simulated": 4305,
+    "reactive_sla_violation_rate_pct": 0.139,
+    "proactive_sla_violation_rate_pct": 0.139,
+    "sla_violation_reduction_pct": 0.0,
+    "reactive_avg_latency_ms": 55.34,
+    "proactive_avg_latency_ms": 55.71,
+    "reactive_avg_utilization_pct": 25.22,
+    "proactive_avg_utilization_pct": 25.86,
+    "reactive_instance_minutes": 16362,
+    "proactive_instance_minutes": 15178,
+    "reactive_estimated_cost_usd": 30.82,
+    "proactive_estimated_cost_usd": 28.8,
+    "anomaly_filter_precision": 0.483,
+    "anomaly_filter_recall": 0.424
+  },
+  "assumptions": {
+    "capacity_per_instance_rps": 20.0,
+    "sla_latency_threshold_ms": 200.0,
+    "provisioning_delay_min": 3,
+    "forecast_horizon_min": 15,
+    "cost_per_instance_minute_usd": 0.0017,
+    "sla_penalty_per_violation_minute_usd": 0.5,
+    "note": "Cost figures and capacity-per-instance are illustrative assumptions for a synthetic-trace demo, not measured cloud pricing."
+  }
+}
